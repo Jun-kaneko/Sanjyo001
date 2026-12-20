@@ -32,8 +32,8 @@
     "sha256": "1736d91d3e335f1a8708f44e6d117ae13228a37fb3abd573af9cb4da867c28c6"
   },
   "000105134.csv": {
-    "fetchedAt": "2026-10-14",
-    "sha256": "e56f1db17704371f34ab18a2d487aa65910a3cfb4efd5ebf3801a5d14378a8e8"
+    "fetchedAt": "2026-12-20",
+    "sha256": "8f453f560c477e2c021d1ead9115ced9af56c3ce960e17d636cffcd321ea8144"
   },
   "000114887.csv": {
     "fetchedAt": "2026-10-14",
@@ -60,12 +60,12 @@
     "sha256": "2eb1a650d437ed6c483eea07773556fe4fce6d6144341930604a2b01ef48df90"
   },
   "000114894.csv": {
-    "fetchedAt": "2026-10-21",
-    "sha256": "d93c815b59fd6b3a822d205968aca939962f1687305451cefda81fedd724775e"
+    "fetchedAt": "2026-12-20",
+    "sha256": "a4a6e73db2d696c070fe90c84bf6ec75d33231b023422d3fe1c0bf97cd4beb32"
   },
   "000121011.csv": {
-    "fetchedAt": "2026-10-14",
-    "sha256": "7ec673531038c43a372d3765949343a209270f9e77d3a3269dcded74427be736"
+    "fetchedAt": "2026-12-20",
+    "sha256": "46ef3b4da59b681d4eb876f8f1869d8d8b85a4ee34eab12d2002e8d523c1435c"
   },
   "DRT_bus_stop_list.csv": {
     "fetchedAt": "2026-10-14",
